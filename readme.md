@@ -4,7 +4,7 @@
 
 This project analyzes employee performance data to identify key factors affecting performance,  
 and builds a predictive model to support data-driven HR decision-making.
-- **Environment Satisfaction** → Direct impact on employee motivation and productivity  
+
 
   
 -
